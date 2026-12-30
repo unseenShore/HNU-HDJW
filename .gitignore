@@ -1,0 +1,10 @@
+# 忽略 Python 编译生成的文件
+*.pyc
+__pycache__/
+
+#私人登录密钥
+/hnu_cookie.txt
+/hnu_credentials.txt
+
+#Log文件
+*.log
