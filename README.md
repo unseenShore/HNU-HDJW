@@ -34,3 +34,15 @@ options:
   --dry-run             只监控，不提交选课
 ```
 
+An Example of COOKIE_FILE:
+```text
+bzb_jsxsd=XXXXXXXXXXXXXXXXXX; SERVERID=XXXXXXXXXXXX
+
+```
+
+An Example of CREDENTIALS_FILE:
+```text
+username=XXXXXXXXXXXX
+password=XXXXXXXXXX
+
+```
